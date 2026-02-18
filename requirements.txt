@@ -7,3 +7,4 @@ pymongo
 uvicorn
 python-multipart
 fastapi
+certifi==2024.2.2
